@@ -1,0 +1,10 @@
+title: Kospel PPE2 → Home Assistant
+description: Reverse-engineering the Kospel PPE2 flow water heater (Modbus RTU) and controlling it from Home Assistant with a Raspberry Pi Pico 2 W
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
+include:
+  - README.md
