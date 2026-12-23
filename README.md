@@ -37,11 +37,13 @@ The heater speaks plain **Modbus RTU** between its main board and its display pa
 4. **[Home Assistant: MQTT topics and entities](docs/home-assistant.md)**.
 5. **[OTA: updating the firmware over WiFi](docs/ota.md)**.
 6. **[The journey: how it was reverse-engineered, the bugs and the version history](docs/journey.md)**.
+7. **[Changelog: every firmware version and what changed](CHANGELOG.md)**. Every version is also a [GitHub Release](https://github.com/zeidaks/kospel-ppe2-home-assistant/releases) with its files.
 
 ## Repository layout
 
 ```
 firmware/   MicroPython code for the Pico 2 W (kospel.py, main.py, secrets.example.py)
+firmware/history/  every earlier firmware version, byte-exact (see CHANGELOG.md)
 tools/      PC-side tools: UART sniffer, live monitor, direct setpoint writer, OTA sender, MQTT test
 docs/       documentation
 images/     board photos

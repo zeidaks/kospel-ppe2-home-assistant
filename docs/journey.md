@@ -52,7 +52,7 @@ The board was removed and photographed, then traced with a multimeter in beeper 
 ## 6. The bridge (Pico 2 W)
 
 - **MicroPython v1.29.0**, plus `umqtt.simple` installed with `mip`.
-- **Firmware versions:**
+- **Firmware versions** (the full details and every file are in the [changelog](../CHANGELOG.md) and the [releases](https://github.com/zeidaks/kospel-ppe2-home-assistant/releases)):
 
 | Version | Change | Outcome |
 |---|---|---|
