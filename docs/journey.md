@@ -31,6 +31,11 @@ The board was removed and photographed, then traced with a multimeter in beeper 
 ## 4. Sniffing
 
 - **Setup:** a CP2102 USB-UART adapter on a Mac, with GND → NAST2 pin 4 and RX → pin 3.
+
+![Sniffing setup: heater open, main board reinstalled, CP2102 on NAST2 feeding the laptop](../images/sniffing-setup.jpg)
+
+*The sniffing setup: the heater is open, the main board is reinstalled, and the two wires from NAST2 go to the CP2102 adapter (red LED) on the laptop. The display shows the setpoint.*
+
 - **Baud scan:** the automatic score picked **2400 baud, which was wrong**.
 - **Looking at the raw data at 9600 baud** showed `03 03 1A …` + CRC. **The CRC matched, so the protocol was Modbus RTU.**
 - **Knob monitor:** register 6 followed the knob, and a `03 10 00 0B …` write appeared on each change.

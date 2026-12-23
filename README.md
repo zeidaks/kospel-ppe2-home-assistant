@@ -10,7 +10,9 @@ The heater speaks plain **Modbus RTU** between its main board and its display pa
 
 > ⚠️ **Danger: 400 V three-phase, up to 15 kW.** The heater is connected to mains. Only open it with **all three phases switched off and verified dead**. Anything you connect is at your own risk, and it may void your warranty. This project is not affiliated with Kospel.
 
-![Main board](images/board-front.jpg)
+![The result: Kospel PPE2 dashboard in Home Assistant](images/ha-dashboard.jpg)
+
+*The result: the heater in Home Assistant. You can see the set temperature, inlet and outlet temperatures, flow, power, energy and cost today, and the last 24 hours.*
 
 ---
 

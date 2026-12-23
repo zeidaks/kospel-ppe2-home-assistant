@@ -2,6 +2,10 @@
 
 [← Back to overview](../README.md)
 
+![Kospel PPE2 dashboard in Home Assistant](../images/ha-dashboard.jpg)
+
+*An example dashboard built from these entities. It also has cost per hour and today's kWh / €, calculated in HA from the power sensor and the electricity price.*
+
 ## Requirements
 
 - The **Mosquitto broker** add-on, and the **MQTT integration** enabled in Home Assistant.
